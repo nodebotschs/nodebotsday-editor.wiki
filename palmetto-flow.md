@@ -21,3 +21,5 @@ module.exports = function action (value, dispatch) {
   ee.emit('send', ne)
 }
 ```
+
+For more info - https://github.com/twilson63/palmettoflow
