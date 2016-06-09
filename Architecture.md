@@ -1,9 +1,9 @@
 This is a visual editor for programming nodebots, the plan is to make the editor capable of creating any nodejs program visually.  The architecture of this application will be separated in to a traditional MVC architecture and be de-coupled using palmetto-flow.
 
 - blocks ([[blockly]] elements)
-- components (views)
-- factories (controllers)
-- services (models)
+- [[components]] (views)
+- [[factories]] (controllers)
+- [[services]] (models)
 
 The view layer or component layer will reside in the components folder, they will use [[hyperscript]] and be stateless, which means they can not manipulate the state of the application, they can only read the state and return [[virtual dom]] rendered output.
 
